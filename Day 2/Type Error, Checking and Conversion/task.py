@@ -1,1 +1,21 @@
-len(12345)
+len("12345")
+
+# print(type("Hello"))
+# print(type(1234))
+# print(type(3.14))
+# print(type(True))
+
+
+# Type Conversion
+str()
+int()
+float()
+bool()
+
+name_of_the_user = input("Enter your name: ")
+length_of_name = len(name_of_the_user)
+
+print(type("Number of letters in your name: "))  # str
+print(type(length_of_name))  # int
+
+print("Number of letters in your name: " + str(length_of_name))

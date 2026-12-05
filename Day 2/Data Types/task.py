@@ -1,12 +1,13 @@
 # Subscripting
-print("Hello"[-1])
+print("Hello"[-3])
+# print(len("1224"))
 # negative number used to count from end.
 
 # String
-print("123" + "345") #Concatination
+print("123" + "345")  # Concatination
 
-#Integer
-print(123+456)
+# Integers
+print(123 + 456)
 
 # Large Integers
 print(123_456_789)
@@ -16,4 +17,4 @@ print("3.145968")
 
 # Boolean
 print(True)
-print(False)
+# print(False)
